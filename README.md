@@ -4,7 +4,7 @@ Preview your live Premiere Pro timeline on your phone and send notes back as tim
 
 ![BeamCut’s Premiere Pro panel beside a live phone preview](media/cover.png)
 
-[Buy BeamCut on Payhip](https://payhip.com/b/BP51i) · by GowthamGFX & RedCut
+[Buy BeamCut on Payhip](https://payhip.com/b/BP51i) · by GowthamGFX
 
 BeamCut helps editors check vertical video on the screen where people will watch it. Scan a QR code in Premiere Pro to see how captions, framing and pacing look on a phone while you edit. The preview runs in the phone’s browser over the local network, so you can skip the export and file transfer.
 
